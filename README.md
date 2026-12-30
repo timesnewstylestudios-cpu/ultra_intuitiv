@@ -1,14 +1,14 @@
-# Godot Engine
-
+# Ultraintuitiv Engine
+---------------------------------------- in work, pending --------------------------------
 <p align="center">
   <a href="https://godotengine.org">
     <img src="misc/logo/ultraintuitiv.png" width="400" alt="Godot Engine logo">
   </a>
 </p>
 
-## 2D and 3D cross-platform game engine
+## 2D and 3D cross-platform game engine forked from Godot
 
-**[Godot Engine](https://godotengine.org) is a feature-packed, cross-platform
+**Ultraintuitiv is a feature-packed, cross-platform
 game engine to create 2D and 3D games from a unified interface.** It provides a
 comprehensive set of [common tools](https://godotengine.org/features), so that
 users can focus on making games without having to reinvent the wheel. Games can
@@ -18,7 +18,7 @@ Web-based platforms and [consoles](https://godotengine.org/consoles).
 
 ## Free, open source and community-driven
 
-Godot is completely free and open source under the very permissive [MIT license](https://godotengine.org/license).
+Ultraintuitiv is completely free and open source under the very permissive [MIT license](https://godotengine.org/license).
 No strings attached, no royalties, nothing. The users' games are theirs, down
 to the last line of engine code. Godot's development is fully independent and
 community-driven, empowering users to help shape their engine to match their
